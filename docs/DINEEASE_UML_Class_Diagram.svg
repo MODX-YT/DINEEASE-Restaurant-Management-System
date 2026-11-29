@@ -6,10 +6,10 @@
 <!-- Title: DINEEASE Pages: 1 -->
 <svg width="3745pt" height="4204pt"
  viewBox="0.00 0.00 1926.00 2162.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-<g id="graph0" class="graph" transform="scale(1.94 1.94) rotate(0) translate(36 2126)">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(36 2126)">
 <title>DINEEASE</title>
 <polygon fill="#ffffff" stroke="transparent" points="-36,36 -36,-2126 1890,-2126 1890,36 -36,36"/>
-<text text-anchor="middle" x="927" y="-2064.4" font-family="DejaVu Sans" font-size="27.00" fill="#192d47">DINEEASE V1.7 &#160;• &#160;UML CLASS DIAGRAM</text>
+<text text-anchor="middle" x="927" y="-2064.4" font-family="DejaVu Sans" font-size="27.00" fill="#192d47">DINEEASE &#160;• &#160;UML CLASS DIAGRAM</text>
 <text text-anchor="middle" x="927" y="-2034.4" font-family="DejaVu Sans" font-size="27.00" fill="#192d47">Java 8 Console&#45;Based Restaurant Reservation &amp; Food Ordering System</text>
 <g id="clust1" class="cluster">
 <title>cluster_application</title>
