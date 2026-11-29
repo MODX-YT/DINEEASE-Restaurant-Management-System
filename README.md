@@ -1,6 +1,5 @@
 # DINEEASE: Modular Restaurant Table Reservation and Food Ordering Management System
 
-**Version:** 1.7  
 **Course:** OOP 101 – Object-Oriented Programming  
 **Academic Year:** 2026–2027  
 **Application Type:** Java Console-Based Application  
@@ -63,12 +62,12 @@ To develop a Java-based restaurant table reservation and food ordering managemen
 
 1. Download or clone the GitHub repository.
 2. Open the project folder in Visual Studio Code.
-3. Open the `DINEEASE TEST` folder containing `run.bat`.
+3. Open the project folder containing `run.bat`.
 4. Double-click `run.bat` to compile and run the application.
 
 ### Option 2: Run Using Terminal
 
-Open a terminal in the `DINEEASE TEST` project folder.
+Open a terminal in the project folder containing `run.bat`.
 
 **Compile:**
 
@@ -198,7 +197,7 @@ Try-catch statements and input validation handle invalid inputs, incorrect dates
 
 ## UML Class Diagram
 
-The UML Class Diagram illustrates the relationships between the main classes of DINEEASE V1.7.
+The UML Class Diagram illustrates the relationships between the main classes of DINEEASE.
 
 It demonstrates how Object-Oriented Programming principles are implemented in the application.
 
@@ -252,7 +251,7 @@ Displays the successful execution of the automated test suites.
 
 ![DINEEASE Test Results](screenshots/07_Test_Results.png)
 
-**Screenshot note:** Screenshots 01–06 were captured from the earlier DINEEASE2 application, which shares these features with V1.7. Screenshot 07 was captured from V1.7. Screenshots 01–06 should be recaptured from V1.7 before strict final-version verification.
+**Screenshot note:** Screenshots 01–06 were captured from the earlier DINEEASE2 application, which shares these features with the current DINEEASE application. Screenshot 07 was captured from the current application. Screenshots 01–06 should be recaptured from the current application before final verification.
 
 ## Automated Testing
 
@@ -273,7 +272,7 @@ DINEEASE includes three automated testing classes:
 
 **Result: ALL 51 AUTOMATED TESTS PASSED.**
 
-These results were verified during local testing of DINEEASE V1.7.
+These results were verified during local testing of DINEEASE.
 
 ### Running Automated Tests
 
@@ -322,12 +321,12 @@ Potential future improvements include:
 6. Supporting multiple staff accounts and user authentication.
 7. Improving reporting and sales analytics.
 
-These features are proposed improvements and are not part of the current V1.7 implementation.
+These features are proposed improvements and are not part of the current DINEEASE implementation.
 
 ## Project Folder Structure
 
 ```text
-DINEEASE TEST/
+DINEEASE/
 ├── src/
 │   └── dineease/
 │       ├── Main.java
@@ -370,18 +369,23 @@ The application automatically creates the `out/` and `data/` directories locally
 
 ## Team Members and Contributions
 
-This project was developed as part of OOP 101 – Object-Oriented Programming.
+DINEEASE was developed collaboratively as part of OOP 101 – Object-Oriented Programming.
 
-| Team Member | GitHub Username | Assigned Responsibilities |
-|---|---|---|
-| [Member 1] | [Username] | Java programming and system implementation |
-| [Member 2] | [Username] | [Actual contribution] |
-| [Member 3] | [Username] | [Actual contribution] |
-| [Member 4, if applicable] | [Username] | [Actual contribution] |
+| Team Member | GitHub Username | Role | Contributions |
+|---|---|---|---|
+| Furto, Alfred | [@alfredrayosfurto-jpg](https://github.com/alfredrayosfurto-jpg) | Documentation Member | Assisted in preparing and completing the project documentation. |
+| Gallardo, King Jherswin B. | [@kingjherswingallardo07-arch](https://github.com/kingjherswingallardo07-arch) | Group Leader | Guided and coordinated the team members and contributed to writing and completing the project documentation. |
+| Jagunap, Natalia Charisse L. | [@25-04045-cell](https://github.com/25-04045-cell) | Documentation Member | Worked on the project documentation and helped organize and prepare the necessary information. |
+| Reyes, Franklin Austin G. | [@MODX-YT](https://github.com/MODX-YT) | Lead Programmer | Led the programming tasks, developed the system, implemented its features, and ensured proper functionality. |
 
-*The table must be completed using verified team member details and actual contributions before final submission.*
+## Project Contributors
 
-All team members are expected to understand the project, participate in development and documentation, and explain their contributions during the final presentation.
+- [Alfred Furto](https://github.com/alfredrayosfurto-jpg)
+- [King Jherswin B. Gallardo](https://github.com/kingjherswingallardo07-arch)
+- [Natalia Charisse L. Jagunap](https://github.com/25-04045-cell)
+- [Franklin Austin G. Reyes](https://github.com/MODX-YT)
+
+Each member contributed to the project according to the responsibilities described above. GitHub commit history separately records repository contributions.
 
 ## GitHub Repository
 
@@ -395,6 +399,6 @@ Compiled output, saved customer records, and local runtime data are excluded usi
 
 ---
 
-**DINEEASE V1.7 — Java 8 Console-Based Restaurant Management System**
+**DINEEASE — Java 8 Console-Based Restaurant Management System**
 
 *Developed for OOP 101 – Object-Oriented Programming, Academic Year 2026–2027.*
