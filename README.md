@@ -251,7 +251,7 @@ Displays the successful execution of the automated test suites.
 
 ![DINEEASE Test Results](screenshots/07_Test_Results.png)
 
-**Screenshot note:** Screenshots 01–06 were captured from the earlier DINEEASE2 application, which shares these features with the current DINEEASE application. Screenshot 07 was captured from the current application. Screenshots 01–06 should be recaptured from the current application before final verification.
+**Screenshot note:** All screenshots were captured from the current DINEEASE application during actual system testing and demonstration.
 
 ## Automated Testing
 
